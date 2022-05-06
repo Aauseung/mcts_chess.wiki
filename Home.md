@@ -15,7 +15,11 @@ Assignee는 해당 이슈의 담당자, Label에는 `담당자`, `TODO`, `우선
 ### 1.1. Issue Naming Rule
 `[<PREFIX>] <Description>` 의 양식을 준수하되, Prefix는 협업하며 맞춰가기로 한다. 또한 Prefix는 대문자를 사용한다.
 
+</br>
+
 ---
+
+</br>
 
 ### 2. Commit Message Convention
 `[<PREFIX>] <Issue_Number> - <Description>` 의 양식을 준수한다.
